@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+ai_article_finder.egg-info/PKG-INFO
+ai_article_finder.egg-info/SOURCES.txt
+ai_article_finder.egg-info/dependency_links.txt
+ai_article_finder.egg-info/requires.txt
+ai_article_finder.egg-info/top_level.txt
+ai_article_scraper/__init__.py
+ai_article_scraper/items.py
+ai_article_scraper/middlewares.py
+ai_article_scraper/pipelines.py
+ai_article_scraper/settings.py
+ai_article_scraper/spiders/__init__.py
+ai_article_scraper/spiders/ap_news.py
+tests/test_spiders.py
